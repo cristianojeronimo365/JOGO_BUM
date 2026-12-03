@@ -109,9 +109,9 @@ O executável será gerado com o nome `jogo_bum`.
 
 ## 8. Autores
 
-- Cristiano Jerónimo
-- Evandra Matias
-- Albertina ...
+- Cristiano Jerónimo(Dev and TechLead)
+- Evandra Matias(Dev and Tester)
+- Albertina ...(Dev  and Tester)
 
 ## 9. Unidade curricular
 
