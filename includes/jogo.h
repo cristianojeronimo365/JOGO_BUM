@@ -4,6 +4,7 @@
 #include "roda.h"
 
 /*
+
  * TAD Jogo
  * Gere as rondas, a contagem, a eliminacao e a determinacao do vencedor.
  */
