@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include "roda.h"
+#include "../includes/roda.h"
 
 static char *duplicar_string(const char *src)
 {

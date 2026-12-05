@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "jogo.h"
+#include "../includes/jogo.h"
 
 static const char *nome_sentido(t_sentido sentido)
 {
